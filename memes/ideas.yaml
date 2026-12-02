@@ -1,0 +1,129 @@
+# Meme-Ideen fuer den Kanal. Jede Idee besteht aus 1 bis 3 Szenen ("beats").
+# text:    grosser Meme-Text im Bild (ohne Emojis, die Schrift kann sie nicht darstellen)
+# clip:    Suchbegriff fuer lizenzfreie Clips auf Pexels (Englisch liefert mehr Treffer)
+# seconds: Länge der Szene
+# Keine Spielszenen aus TV-Übertragungen und keine echten Spieler verwenden.
+
+- id: kreisliga-joker
+  series: Kreisliga-Wahrheiten
+  title: Der Trainer wechselt sich selbst ein
+  beats:
+    - text: "POV: Kreisliga, 85. Minute, 0:3 hinten."
+      clip: "amateur football match"
+      seconds: 3.5
+    - text: "Der Trainer wechselt sich selbst ein."
+      clip: "old man stretching sports"
+      seconds: 4
+  caption: "Jede Mannschaft hat so einen 😂"
+  hashtags: [kreisliga, fussball, fussballmemes, amateurfussball]
+
+- id: kabinen-typen
+  series: Typen von ...
+  title: Die 5 Typen in jeder Kabine
+  beats:
+    - text: "Der, der 2 Stunden vor Anstoß da ist"
+      clip: "clock ticking"
+      seconds: 2.5
+    - text: "Der, der IMMER seine Schienbeinschoner vergisst"
+      clip: "man searching bag"
+      seconds: 2.5
+    - text: "Der Kabinen-DJ mit Ballermann-Hits"
+      clip: "speaker party music"
+      seconds: 2.5
+  caption: "Welcher bist du? Markier deine Kabine 👇"
+  hashtags: [kabine, kreisliga, fussballmemes]
+
+- id: nachspielzeit
+  series: Fan-Leid
+  title: Mein Verein in der Nachspielzeit
+  beats:
+    - text: "Mein Verein nach 89 Minuten Führung:"
+      clip: "calm lake sunrise"
+      seconds: 3
+    - text: "Mein Verein in der 90.+4:"
+      clip: "chaos explosion"
+      seconds: 3.5
+  caption: "Jedes. Verdammte. Mal. 😭"
+  hashtags: [fussballfan, nachspielzeit, fussballmemes]
+
+- id: abseits-experte
+  series: Fan-Leid
+  title: Der Experte am Bratwurststand
+  beats:
+    - text: "\"Schiri, das war NIE im Leben Abseits!\""
+      clip: "angry man shouting"
+      seconds: 3
+    - text: "Ich, 80 Meter entfernt am Bratwurststand:"
+      clip: "sausage grill"
+      seconds: 3.5
+  caption: "Experten am Spielfeldrand 🌭"
+  hashtags: [schiri, abseits, fussballmemes]
+
+- id: naechstes-tor-gewinnt
+  series: Kreisliga-Wahrheiten
+  title: Nächstes Tor gewinnt
+  beats:
+    - text: "POV: Jemand sagt \"Nächstes Tor gewinnt\""
+      clip: "kids playing football park"
+      seconds: 3
+    - text: "2 Stunden später:"
+      clip: "night street lamp"
+      seconds: 3
+  caption: "Keiner will verlieren 🌚"
+  hashtags: [bolzplatz, fussball, fussballmemes]
+
+- id: sonntag-10-uhr
+  series: Kreisliga-Wahrheiten
+  title: Sonntag 10 Uhr Anstoß
+  beats:
+    - text: "Samstag, 2 Uhr nachts: \"Morgen spielen wir die weg!\""
+      clip: "party night club"
+      seconds: 3.5
+    - text: "Sonntag, 10 Uhr, Anstoß:"
+      clip: "tired man coffee"
+      seconds: 3.5
+  caption: "Kreisliga-Vorbereitung auf Profi-Niveau 🍻"
+  hashtags: [kreisliga, sonntag, fussballmemes]
+
+- id: neue-schuhe
+  series: Erwartung vs. Realität
+  title: Neue Fußballschuhe
+  beats:
+    - text: "Erwartung: Mit den neuen Schuhen spiele ich wie ein Profi"
+      clip: "football boots"
+      seconds: 3.5
+    - text: "Realität: Blasen nach 10 Minuten"
+      clip: "man limping"
+      seconds: 3.5
+  caption: "Einlaufen nicht vergessen 😅"
+  hashtags: [fussballschuhe, erwartungvsrealitaet, fussballmemes]
+
+- id: ball-ueber-zaun
+  series: Kreisliga-Wahrheiten
+  title: Wer schießt, holt
+  beats:
+    - text: "Wenn der Ball beim Nachbarn landet und alle auf dich zeigen"
+      clip: "people pointing finger"
+      seconds: 4.5
+  caption: "Wer schießt, holt 🫡"
+  hashtags: [bolzplatz, kindheit, fussballmemes]
+
+- id: papa-seitenlinie
+  series: Typen von ...
+  title: Der Papa an der Seitenlinie
+  beats:
+    - text: "Papa bei der F-Jugend: hat nie Fußball gespielt, weiß aber alles besser als der Trainer"
+      clip: "man shouting gesturing"
+      seconds: 5
+  caption: "Markier den Papa aus deinem Verein 📢"
+  hashtags: [jugendfussball, fussballeltern, fussballmemes]
+
+- id: tippspiel
+  series: Fan-Leid
+  title: Allein auf den Außenseiter getippt
+  beats:
+    - text: "Wenn du als Einziger in der Tippspiel-Gruppe auf den Außenseiter getippt hast"
+      clip: "man celebrating alone"
+      seconds: 5
+  caption: "Ich hab's euch gesagt 🏆"
+  hashtags: [tippspiel, fussball, fussballmemes]
