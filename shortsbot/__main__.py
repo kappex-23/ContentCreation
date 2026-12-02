@@ -116,7 +116,7 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("ids", nargs="*")
     p.add_argument("--force", action="store_true", help="auch schon gerenderte neu erzeugen")
     p.add_argument("--no-clips", action="store_true", help="ohne Pexels, nur Farbhintergrund")
-    p.add_argument("--watermark", default="", help="z. B. @kreisligakabine unten im Bild")
+    p.add_argument("--watermark", default=config.env("WATERMARK"), help="Kanalname unten im Bild (Standard: WATERMARK in .env)")
     p.set_defaults(func=cmd_render)
     sub.add_parser("review").set_defaults(func=cmd_review)
     p = sub.add_parser("approve")
