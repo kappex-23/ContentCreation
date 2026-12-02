@@ -1,6 +1,6 @@
 # ContentCreation
 
-Anonymer Fußball-Meme-Kanal für YouTube Shorts und Instagram Reels.
+**Kabinengeflüster** (@kabinen.gefluester): anonymer Fußball-Meme-Kanal für YouTube Shorts und Instagram Reels.
 
 Das Programm `shortsbot` erledigt die Arbeit, die sich wiederholt:
 
@@ -33,7 +33,7 @@ Danach `.env` öffnen und die Zugangsdaten eintragen (siehe unten). Die Datei `.
 
 ```bash
 python -m shortsbot list                               # alle Ideen und ihr Status
-python -m shortsbot render --watermark @deinkanal      # neue Ideen als Video erzeugen
+python -m shortsbot render                             # neue Ideen als Video erzeugen (mit @kabinen.gefluester)
 #   -> output/review.html im Browser öffnen und Videos ansehen
 python -m shortsbot approve kreisliga-joker tippspiel  # einzelne freigeben (oder: approve --all)
 python -m shortsbot publish                            # 1 freigegebenes Video posten (--limit 2 für mehr)
